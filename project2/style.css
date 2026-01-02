@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+  overflow-x: hidden;
+  color: white;
+}
+
+.wrapper {
+  height: 220vh;
+  position: relative;
+}
+
+/* Background images */
+/* .bg img {
+  position: absolute;
+  height: 150px;
+  width: 200px;
+  opacity: 0.6;
+  filter: blur(0px);
+  transition: filter 0.3s ease;
+} */
+
+
+/* Positions */
+
+/* .bg img:nth-child(1) { transform: translate(-50%, -50%) rotate(5deg); }
+.bg img:nth-child(2) { transform: translate(-50%, -50%) rotate(10deg); }
+.bg img:nth-child(3) { transform: translate(-50%, -50%) rotate(15deg); }
+.bg img:nth-child(4) { transform: translate(-50%, -50%) rotate(20deg); }
+.bg img:nth-child(5) { transform: translate(-50%, -50%) rotate(25deg); }
+.bg img:nth-child(6) { transform: translate(-50%, -50%) rotate(30deg); }
+.bg img:nth-child(7) { transform: translate(-50%, -50%) rotate(35deg); }
+.bg img:nth-child(8) { transform: translate(-50%, -50%) rotate(40deg); } */
+
+
+.bg {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.bg img {
+  position: absolute;
+  width: 220px; /* adjust if needed */
+}
+
+/* Top-left */
+.bg img:nth-child(1) {
+  top: 10%;
+  left: 20%;
+  transform: rotate(-15deg);
+}
+
+/* Right-center */
+.bg img:nth-child(2) {
+  top: 55%;
+  left: 25%;
+  /* transform: rotate(10deg); */
+}
+
+/* Bottom-left */
+.bg img:nth-child(3) {
+  top: 95%;
+  left: 20%;
+  transform: rotate(-20deg);
+}
+
+/* Bottom-right */
+.bg img:nth-child(4) {
+  top: 145%;
+  left: 25%;
+  transform: rotate(-5deg);
+}
+
+/* Extra scattered ones */
+.bg img:nth-child(5) {
+  top: 20%;
+  left: 65%;
+  transform: rotate(-8deg);
+}
+
+.bg img:nth-child(6) {
+  top: 75%;
+  left: 60%;
+  transform: rotate(-12deg);
+}
+
+.bg img:nth-child(7) {
+  top: 119%;
+  left: 65%;
+  /* transform: rotate(-12deg); */
+}
+
+.bg img:nth-child(8) {
+  top: 170%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+
+.bg img:nth-child(9) {
+  top: 210%;
+  left: 20%;
+  transform: rotate(-18deg);
+}
+.bg img:nth-child(10) {
+  top: 230%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+/* 
+.bg img:nth-child(11) {
+  top: 310%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+.bg img:nth-child(12) {
+  top: 160%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+.bg img:nth-child(13) {
+  top: 160%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+.bg img:nth-child(14) {
+  top: 160%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+.bg img:nth-child(15) {
+  top: 160%;
+  left: 70%;
+  transform: rotate(-18deg);
+}
+.bg img:nth-child(16) {
+  top: 160%;
+  left: 70%;
+  transform: rotate(-18deg);
+} */
+
+
+
+/* Spacer pushes content down */
+/* .spacer {
+  height: 100vh;
+} */
+
+/* Glass Card */
+.glass {
+  position: relative;
+  margin: 0 auto;
+  width: 280px;
+  padding: 30px;
+  text-align: center;
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px) brightness(85%);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.25);
+}
